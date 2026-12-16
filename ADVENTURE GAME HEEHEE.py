@@ -17,7 +17,7 @@ print("")
 
 
 
-print("Welcome to the DUNGEON!")
+print("Welcome to the dungeon!")
 left_or_right1 = input("As you enter you can either go {left} or {right} What do you chose?").lower().strip()
 if left_or_right1 == "left":
     print("there is a sphynx in front of you blocking the way! she says: ")
