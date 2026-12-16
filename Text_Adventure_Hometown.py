@@ -11,4 +11,4 @@ print("Road two is much easier travelling but less rewards")
 time.sleep(2.6)
 travel_location = input(f"Now {Name} Road 1 or Road 2 which will you choose?").lower().strip()
 if travel_location == "road1":
-    print("Alright ff")
+    print("Alright ff") d
