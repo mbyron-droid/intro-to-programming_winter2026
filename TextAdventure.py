@@ -1,4 +1,4 @@
-input("Your at a family gathering, sitting alone in the living room, with the rest of the family in the kitchen, do you (1) join everyone in the kitchen or (2) stay where you are?")
+print("Your at a family gathering, sitting alone in the living room, with the rest of the family in the kitchen, do you (1) join everyone in the kitchen or (2) stay where you are?")
 userAnswer = input()
 
 if userAnswer == "1":
