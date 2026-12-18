@@ -36,3 +36,4 @@ else:
         print("You perfectly adjust the mainsail such that you are able to sail back into port.")
     else:
         print("You loose all your speed, and end up just getting a tow back from a nearby safety boat.")
+#
