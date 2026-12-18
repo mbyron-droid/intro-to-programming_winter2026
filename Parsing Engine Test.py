@@ -22,7 +22,7 @@ def function_interpreter():
             print(verb_list[list_counter])
             break
 
-
+#
 
 function_interpreter()
 
