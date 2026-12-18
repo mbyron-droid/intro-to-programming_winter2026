@@ -13,18 +13,16 @@ print("    ░       ░  ░    ░  ░░ ░          ░ ░         ░   
 print("                        ░                                   ")
 print("")
 
-
-
-
-
 print("Welcome to the dungeon!")
+print("pls press enter at every stop in the program.")
+print("")
 left_or_right1 = input("As you enter you can either go {left} or {right} What do you chose?").lower().strip()
 if left_or_right1 == "left":
     print("there is a sphynx in front of you blocking the way! she says: ")
     riddle = input("What has to be broken before you can use it?").lower()
     if riddle == "egg" or riddle == "a egg" or riddle == "an egg" or riddle == "the egg" or riddle == "eggs":
         print("the sphynx congratulates you on your cunning! and she moves out of the way.")
-        keys = +1
+        keys += 1
         print("You got a key!")
     else:
         print("you got the riddle wrong...")
@@ -42,10 +40,21 @@ else:
         print("you hugged the wall and came to the end of the maze!")
         input("")
         print("you found a key while you were in the maze as well!")
-        keys = +1
+        keys += 1
         input("")
 
-print(keys)
+if death == 0:
+    print("")
+    print("          .-~~~~~-.")
+    print("       .-'  .---.  '-.")
+    print("      /   .'     '.   \\          _____  _____")
+    print("     |   /   .-.   \\   |________|     ||     |____________________________________")
+    print("     |  |   ( * )   |  |========|=====||=====|====================================|")
+    print("     |   \\   '-'   /   |--------|-----||-----|-----------------------.            |")
+    print("      \\   '.     .'   /         |_____||_____|                       |  .-.  .-.  |")
+    print("       '-.  '---'  .-'                                               |  | |  | |  |")
+    print("          '-~~~~~-'                                                  |__| |__| |__|")
+
 
 #NEXT LEVEL!!
 if death == 0:
@@ -59,7 +68,17 @@ if death == 0:
     water_or_monster = input("").lower()
     if water_or_monster == "jump" or water_or_monster == "jump in" or water_or_monster == "jump in the water":
         print("you dive in and see a underwater tunnel to swim through! as you go through you can see a key in the tunnel.")
-        keys = +1
+        keys += 1
+        print("")
+        print("          .-~~~~~-.")
+        print("       .-'  .---.  '-.")
+        print("      /   .'     '.   \\          _____  _____")
+        print("     |   /   .-.   \\   |________|     ||     |____________________________________")
+        print("     |  |   ( * )   |  |========|=====||=====|====================================|")
+        print("     |   \\   '-'   /   |--------|-----||-----|-----------------------.            |")
+        print("      \\   '.     .'   /         |_____||_____|                       |  .-.  .-.  |")
+        print("       '-.  '---'  .-'                                               |  | |  | |  |")
+        print("          '-~~~~~-'                                                  |__| |__| |__|")
 
     else:
         print("you dont trust the water. you wait for the monster to catch up. As you get eaten alive by the monster your life flashes before your eyes.")
@@ -67,9 +86,9 @@ if death == 0:
     input("")
     print("as you come out of the water you can see a ornately carved metal gate barring your path. there is no way forward. this is it.")
 
-print(keys)
 
 if keys > 1 and death == 0:
+    input("")
     print("there are two locks in the door though... YOUR KEYS! You can use those to open the door!")
     print("the door slowly opens with the keys and you continue on through the dungeon...")
 
