@@ -23,7 +23,7 @@ def function_interpreter():
             break
 
 
-#
+
 function_interpreter()
 
 #input either "{word in move words list} up the stairs" or "{word in pickup list} the sword" for testing purposes
