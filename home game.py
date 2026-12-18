@@ -66,7 +66,7 @@ if userMorning == "sleep":
             print("You check your bag and find a hole in it")
             print("The stranger starts winding up")
             print("They hit you so hard you die")
-            print("YOU SUCK")
+            print("YOU SUCK.")
 
 if userMorning == "wake up":
     print("You leisurely go through your morning schedule, and find you have extra time.")
