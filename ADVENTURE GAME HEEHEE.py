@@ -45,6 +45,8 @@ else:
         keys = +1
         input("")
 
+print(keys)
+
 #NEXT LEVEL!!
 if death == 0:
     left_or_right2 = input("as you enter the next room you see a drain in the floor. do you {go down the drain} or {keep going} straight?").lower()
@@ -64,6 +66,9 @@ if death == 0:
         death = 1
     input("")
     print("as you come out of the water you can see a ornately carved metal gate barring your path. there is no way forward. this is it.")
+
+print(keys)
+
 if keys > 1 and death == 0:
     print("there are two locks in the door though... YOUR KEYS! You can use those to open the door!")
     print("the door slowly opens with the keys and you continue on through the dungeon...")
